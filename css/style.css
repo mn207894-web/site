@@ -102,6 +102,7 @@ body {
   max-width: 1400px;
   margin: 0 auto;
   padding: 20px;
+  padding-bottom: 80px;
   gap: 20px;
 }
 
@@ -537,6 +538,20 @@ body {
 .footer {
   padding: 16px 24px;
   animation: slideUp 0.5s ease;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  border-radius: 0;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+}
+
+.footer .footer-content {
+  max-width: 1400px;
+  margin: 0 auto;
 }
 
 @keyframes slideUp {
