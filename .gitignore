@@ -1,0 +1,7 @@
+# Exclude executable files
+downloads/*.exe
+downloads/*.zip
+downloads/*.msi
+
+# Keep the downloads folder structure
+!downloads/.gitkeep

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RobBob Launcher - Скачать</title>
+    <meta name="description" content="Современный лаунчер RobBob для игр. Скачайте последнюю версию.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="bg-gradient"></div>
+    
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="glass-panel header">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <span class="logo-text">ROBBOB</span>
+            </div>
+            <nav class="nav-links">
+                <button class="nav-btn active" data-page="home">Главная</button>
+                <button class="nav-btn" data-page="news">Новости</button>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Home Page -->
+            <div class="page active" id="home">
+                <div class="hero">
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            <span class="gradient-text">ROBBOB</span>
+                            <span class="subtitle">LAUNCHER</span>
+                        </h1>
+                        <p class="hero-desc">Современный игровой лаунчер с минималистичным дизайном</p>
+                        
+                        <div class="download-section">
+                            <a href="downloads/RobBobLauncher-Setup.exe" class="download-btn" id="downloadBtn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                                <span>Скачать лаунчер</span>
+                            </a>
+                            <div class="version-info">
+                                <span class="version-badge">v1.0.0</span>
+                                <span class="size-info">~45 MB</span>
+                            </div>
+                        </div>
+
+                        <!-- Features -->
+                        <div class="features-grid">
+                            <div class="feature-card glass-panel">
+                                <div class="feature-icon">⚡</div>
+                                <h3>Быстрый запуск</h3>
+                                <p>Моментальный запуск игр без задержек</p>
+                            </div>
+                            <div class="feature-card glass-panel">
+                                <div class="feature-icon">🎨</div>
+                                <h3>Современный дизайн</h3>
+                                <p>Минималистичный интерфейс с эффектом стекла</p>
+                            </div>
+                            <div class="feature-card glass-panel">
+                                <div class="feature-icon">🔒</div>
+                                <h3>Безопасность</h3>
+                                <p>Защита данных и автоматические обновления</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- News Page -->
+            <div class="page" id="news">
+                <div class="news-container">
+                    <h2 class="page-title">Новости и обновления</h2>
+                    
+                    <div class="news-list">
+                        <article class="news-item glass-panel">
+                            <div class="news-header">
+                                <span class="news-badge new">Новое</span>
+                                <time class="news-date">15 декабря 2025</time>
+                            </div>
+                            <h3 class="news-title">Релиз версии 1.0.0</h3>
+                            <p class="news-desc">
+                                Первая стабильная версия RobBob Launcher. Включает все основные функции: 
+                                быстрый запуск игр, автоматические обновления, современный интерфейс с темной и светлой темами.
+                            </p>
+                            <div class="news-tags">
+                                <span class="tag">Релиз</span>
+                                <span class="tag">Стабильная версия</span>
+                            </div>
+                        </article>
+
+                        <article class="news-item glass-panel">
+                            <div class="news-header">
+                                <time class="news-date">10 декабря 2025</time>
+                            </div>
+                            <h3 class="news-title">Бета-тестирование завершено</h3>
+                            <p class="news-desc">
+                                Благодарим всех участников бета-тестирования! Ваши отзывы помогли улучшить лаунчер 
+                                и исправить критические ошибки перед релизом.
+                            </p>
+                            <div class="news-tags">
+                                <span class="tag">Бета</span>
+                            </div>
+                        </article>
+
+                        <article class="news-item glass-panel">
+                            <div class="news-header">
+                                <time class="news-date">5 декабря 2025</time>
+                            </div>
+                            <h3 class="news-title">Анонс RobBob Launcher</h3>
+                            <p class="news-desc">
+                                Представляем новый игровой лаунчер с фокусом на производительность и удобство. 
+                                Скоро выйдет первая публичная версия.
+                            </p>
+                            <div class="news-tags">
+                                <span class="tag">Анонс</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="glass-panel footer">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <span class="footer-text">© 2025 RobBob Launcher</span>
+                    <span class="footer-divider">•</span>
+                    <span class="footer-text">Сделано с ❤️</span>
+                </div>
+                <div class="footer-right">
+                    <div class="status-indicator">
+                        <div class="status-dot"></div>
+                        <span class="status-text">Все системы работают</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <span class="toast-icon">✓</span>
+            <span class="toast-text">Загрузка началась!</span>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
